@@ -1,2 +1,2 @@
 # demo
-My first repository, Author - Dileep Kumar
+My first repository, Author - Dileep Kumar Rathaur
